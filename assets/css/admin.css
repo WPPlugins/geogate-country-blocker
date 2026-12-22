@@ -1,0 +1,1558 @@
+/**
+ * GeoGate admin design, DevOptix Technologies
+ *
+ * Premium, minimal, luxury: warm paper tones, hairline borders, near-black
+ * ink, one muted brass accent, generous spacing, no decorative clutter.
+ * Loaded only on GeoGate screens. Presentation only, every class and ID
+ * here matches the markup the plugin already renders.
+ */
+
+.geogate-settings-wrap,
+.geogate-logs-wrap,
+.geogate-analytics-wrap,
+.geogate-live-monitor-wrap {
+	--gg-ink: #131518;
+	--gg-ink-2: #3f444a;
+	--gg-muted: #71767c;
+	--gg-faint: #a2a6a3;
+	--gg-line: #e7e5df;
+	--gg-line-strong: #d8d5cc;
+	--gg-paper: #ffffff;
+	--gg-soft: #fbfaf7;
+	--gg-accent: #9a7b2d;
+	--gg-accent-dark: #7d6220;
+	--gg-gold: #c9a86a;
+	--gg-green: #2f7d5b;
+	--gg-red: #b3382e;
+	--gg-slate: #4a6b8a;
+	--gg-radius: 14px;
+	--gg-shadow: 0 1px 2px rgba(19, 21, 24, 0.04);
+	max-width: 1240px;
+}
+
+.geogate-live-monitor-wrap {
+	max-width: 1440px;
+}
+
+/* ---------- Brand bar + tabs ---------- */
+
+.geogate-hero {
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	padding: 22px 26px 0;
+	margin: 18px 0 26px;
+	box-shadow: var(--gg-shadow);
+}
+
+.geogate-hero-brand {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+
+.geogate-logo {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 46px;
+	height: 46px;
+	border-radius: 12px;
+	background: var(--gg-ink);
+	color: var(--gg-gold);
+	flex: none;
+}
+
+.geogate-hero-text {
+	display: flex;
+	flex-direction: column;
+	gap: 1px;
+}
+
+.geogate-hero-name {
+	color: var(--gg-ink);
+	font-size: 20px;
+	font-weight: 700;
+	letter-spacing: -0.015em;
+	line-height: 1.2;
+}
+
+.geogate-hero-by {
+	color: var(--gg-faint);
+	font-size: 12.5px;
+}
+
+.geogate-hero-tag {
+	color: var(--gg-muted);
+	font-size: 13.5px;
+	margin-top: 5px;
+}
+
+.geogate-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-top: 20px;
+	padding: 12px 0 14px;
+	border-top: 1px solid var(--gg-line);
+}
+
+.geogate-nav-link {
+	color: var(--gg-ink-2);
+	text-decoration: none;
+	font-size: 13.5px;
+	font-weight: 500;
+	padding: 8px 15px;
+	border-radius: 999px;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.geogate-nav-link:hover {
+	color: var(--gg-ink);
+	background: #f4f2ec;
+}
+
+.geogate-nav-link:focus {
+	color: var(--gg-ink);
+	box-shadow: 0 0 0 3px rgba(154, 123, 45, 0.18);
+	outline: none;
+}
+
+.geogate-nav-link.is-active {
+	background: var(--gg-ink);
+	color: #fff;
+	font-weight: 600;
+}
+
+/* ---------- Page titles ---------- */
+
+.geogate-settings-wrap > h1,
+.geogate-logs-wrap > h1,
+.geogate-analytics-wrap > h1,
+.geogate-live-monitor-wrap > h1 {
+	font-size: 20px;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+	color: var(--gg-ink);
+	padding: 0;
+	margin: 0 0 8px;
+	display: flex;
+	align-items: center;
+}
+
+/* ---------- Same buttons and fields everywhere ---------- */
+
+.geogate-settings-wrap .button,
+.geogate-logs-wrap .button,
+.geogate-analytics-wrap .button,
+.geogate-live-monitor-wrap .button {
+	min-height: 36px;
+	box-sizing: border-box;
+	border-radius: 8px;
+	padding: 0 15px;
+	font-size: 13.5px;
+	font-weight: 500;
+	color: var(--gg-ink-2);
+	background: var(--gg-paper);
+	border-color: var(--gg-line-strong);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	box-shadow: none;
+}
+
+.geogate-settings-wrap .button:hover,
+.geogate-logs-wrap .button:hover,
+.geogate-analytics-wrap .button:hover,
+.geogate-live-monitor-wrap .button:hover {
+	border-color: var(--gg-ink-2);
+	color: var(--gg-ink);
+	background: var(--gg-paper);
+}
+
+.geogate-settings-wrap .button-primary,
+.geogate-logs-wrap .button-primary,
+.geogate-analytics-wrap .button-primary,
+.geogate-live-monitor-wrap .button-primary {
+	background: var(--gg-ink);
+	border-color: var(--gg-ink);
+	color: #fff;
+}
+
+.geogate-settings-wrap .button-primary:hover,
+.geogate-settings-wrap .button-primary:focus,
+.geogate-logs-wrap .button-primary:hover,
+.geogate-logs-wrap .button-primary:focus,
+.geogate-analytics-wrap .button-primary:hover,
+.geogate-analytics-wrap .button-primary:focus,
+.geogate-live-monitor-wrap .button-primary:hover,
+.geogate-live-monitor-wrap .button-primary:focus {
+	background: #2a2d31;
+	border-color: #2a2d31;
+	color: #fff;
+}
+
+.geogate-settings-wrap .button-small {
+	min-height: 32px;
+	padding: 0 11px;
+	font-size: 12.5px;
+}
+
+.geogate-settings-wrap input[type="text"],
+.geogate-settings-wrap input[type="url"],
+.geogate-settings-wrap input[type="email"],
+.geogate-settings-wrap input[type="number"],
+.geogate-settings-wrap input[type="password"],
+.geogate-settings-wrap input[type="search"],
+.geogate-settings-wrap select,
+.geogate-logs-wrap input[type="text"],
+.geogate-logs-wrap select {
+	min-height: 38px;
+	box-sizing: border-box;
+	border-radius: 8px;
+	border: 1px solid var(--gg-line-strong);
+	background: var(--gg-paper);
+	color: var(--gg-ink);
+	font-size: 13.5px;
+	padding: 0 12px;
+	box-shadow: none;
+}
+
+.geogate-settings-wrap textarea {
+	box-sizing: border-box;
+	border-radius: 8px;
+	border: 1px solid var(--gg-line-strong);
+	background: var(--gg-paper);
+	color: var(--gg-ink);
+	font-size: 13.5px;
+	line-height: 1.55;
+	padding: 10px 12px;
+	box-shadow: none;
+}
+
+.geogate-settings-wrap input:focus,
+.geogate-settings-wrap select:focus,
+.geogate-settings-wrap textarea:focus {
+	border-color: var(--gg-ink);
+	box-shadow: 0 0 0 3px rgba(154, 123, 45, 0.16);
+	outline: none;
+}
+
+.geogate-settings-wrap input[type="checkbox"],
+.geogate-settings-wrap input[type="radio"] {
+	accent-color: var(--gg-ink);
+}
+
+/* ---------- Settings: label column + fields ---------- */
+
+.geogate-settings-grid {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+	margin: 20px 0;
+	max-width: 1120px;
+}
+
+.geogate-settings-card {
+	display: grid;
+	grid-template-columns: 248px 1fr;
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	box-shadow: var(--gg-shadow);
+	overflow: hidden;
+}
+
+.geogate-card-header {
+	padding: 26px 8px 26px 26px;
+}
+
+.geogate-card-header h2 {
+	margin: 0;
+	font-size: 15px;
+	font-weight: 650;
+	letter-spacing: -0.005em;
+	color: var(--gg-ink);
+	line-height: 1.35;
+}
+
+.geogate-settings-card .geogate-card-content {
+	padding: 26px 28px;
+	min-width: 0;
+}
+
+.geogate-settings-card .geogate-card-content > h3 {
+	margin: 6px 0 16px;
+	padding-top: 20px;
+	font-size: 13px;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.07em;
+	color: var(--gg-ink-2);
+	border-top: 1px solid var(--gg-line);
+}
+
+.geogate-field-group {
+	margin-bottom: 18px;
+}
+
+.geogate-field-group:last-child {
+	margin-bottom: 0;
+}
+
+.geogate-field-group label {
+	display: block;
+	font-weight: 550;
+	font-size: 13.5px;
+	margin-bottom: 7px;
+	color: var(--gg-ink-2);
+}
+
+.geogate-field-group input[type="text"],
+.geogate-field-group input[type="url"],
+.geogate-field-group input[type="email"],
+.geogate-field-group input[type="number"],
+.geogate-field-group input[type="password"],
+.geogate-field-group select,
+.geogate-field-group textarea {
+	width: 100%;
+	max-width: 440px;
+}
+
+.geogate-field-group input.code {
+	font-family: ui-monospace, Monaco, Consolas, monospace;
+	font-size: 13px;
+}
+
+.geogate-field-group input.small-text {
+	width: 88px;
+}
+
+.geogate-field-description {
+	margin: 7px 0 0;
+	font-size: 13px;
+	color: var(--gg-muted);
+	line-height: 1.55;
+	max-width: 560px;
+}
+
+.geogate-field-description code {
+	background: #f4f2ec;
+	padding: 2px 6px;
+	border-radius: 4px;
+	font-size: 12px;
+	color: var(--gg-ink-2);
+}
+
+.geogate-field-warning {
+	margin: 9px 0 0;
+	padding: 10px 13px;
+	background: #faf3df;
+	border-left: 3px solid var(--gg-accent);
+	border-radius: 0 8px 8px 0;
+	color: #6d5a1e;
+	font-size: 13px;
+	line-height: 1.5;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	max-width: 560px;
+}
+
+.geogate-field-warning .dashicons {
+	color: var(--gg-accent);
+}
+
+.geogate-field-row {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+.geogate-field-divider {
+	height: 1px;
+	background: var(--gg-line);
+	margin: 22px 0;
+}
+
+.geogate-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 7px 13px;
+	border-radius: 999px;
+	font-size: 13px;
+	font-weight: 550;
+}
+
+.geogate-status-success {
+	background: #edf5f0;
+	color: #256b4d;
+}
+
+.geogate-status-success .dashicons {
+	color: var(--gg-green);
+}
+
+.geogate-status-warning {
+	background: #faf3df;
+	color: #7a5b12;
+}
+
+.geogate-button-group {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.geogate-custom-download {
+	display: flex;
+	gap: 10px;
+	margin-top: 10px;
+}
+
+.geogate-custom-download input[type="url"] {
+	flex: 1;
+}
+
+.geogate-upload-section {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.geogate-upload-section input[type="file"] {
+	max-width: 320px;
+	font-size: 13.5px;
+	color: var(--gg-ink-2);
+}
+
+.geogate_country_selector {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 8px;
+	align-items: center;
+}
+
+.geogate_country_selector select {
+	flex: 1;
+	max-width: none;
+}
+
+.geogate_country_selector .button {
+	flex: none;
+	width: 38px;
+	height: 38px;
+	padding: 0;
+}
+
+.geogate_enable_redirect {
+	margin-top: 10px;
+}
+
+/* Sticky save bar */
+
+.geogate-save-section {
+	position: sticky;
+	bottom: 14px;
+	background: rgba(255, 255, 255, 0.95);
+	backdrop-filter: blur(8px);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	padding: 14px 18px;
+	margin: 4px 0 20px;
+	max-width: 1120px;
+	box-shadow: 0 12px 30px rgba(19, 21, 24, 0.08);
+}
+
+.geogate-save-section .submit {
+	margin: 0;
+	padding: 0;
+}
+
+.geogate-save-section .button-primary {
+	min-height: 42px;
+	padding: 0 22px;
+	font-size: 14px;
+	font-weight: 600;
+	border-radius: 9px;
+}
+
+/* ---------- Block Logs ---------- */
+
+.geogate-logs-wrap {
+	max-width: 1180px;
+}
+
+.geogate-logs-wrap > .description {
+	color: var(--gg-muted);
+	font-size: 13.5px;
+	margin: 2px 0 16px;
+}
+
+.geogate-logs-wrap table.widefat {
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	overflow: hidden;
+	box-shadow: var(--gg-shadow);
+	border-collapse: separate;
+	border-spacing: 0;
+}
+
+.geogate-logs-wrap table.widefat thead th {
+	background: var(--gg-paper);
+	font-size: 11px;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.07em;
+	color: var(--gg-muted);
+	border-bottom: 1px solid var(--gg-line-strong);
+	padding: 14px 12px;
+}
+
+.geogate-logs-wrap table.widefat tbody td {
+	padding: 13px 12px;
+	vertical-align: middle;
+	color: var(--gg-ink-2);
+	border-bottom: 1px solid var(--gg-line);
+}
+
+.geogate-logs-wrap table.widefat tbody tr:last-child td {
+	border-bottom: none;
+}
+
+.geogate-logs-wrap table.widefat.striped > tbody > :nth-child(odd) {
+	background: var(--gg-paper);
+}
+
+.geogate-logs-wrap table.widefat.striped > tbody > :nth-child(even) {
+	background: var(--gg-soft);
+}
+
+.geogate-logs-wrap .tablenav {
+	margin-top: 18px;
+}
+
+.geogate-logs-wrap .tablenav-pages {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: center;
+}
+
+.geogate-logs-wrap .tablenav-pages .button {
+	min-width: 36px;
+	padding: 0 10px;
+}
+
+.geogate-logs-wrap .tablenav-pages .button-primary.disabled {
+	opacity: 0.9;
+	pointer-events: none;
+}
+
+/* ---------- Analytics ---------- */
+
+.geogate-date-range-selector {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 2px;
+	margin: 16px 0 22px;
+	padding: 4px;
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: 999px;
+	box-shadow: var(--gg-shadow);
+}
+
+.geogate-date-range-selector .button {
+	margin: 0;
+	border: none;
+	background: transparent;
+	border-radius: 999px;
+	min-height: 32px;
+	padding: 0 16px;
+	color: var(--gg-muted);
+}
+
+.geogate-date-range-selector .button:hover {
+	background: #f4f2ec;
+	color: var(--gg-ink);
+	border: none;
+}
+
+.geogate-date-range-selector .button.active {
+	background: var(--gg-ink);
+	color: #fff;
+	font-weight: 600;
+}
+
+.geogate-loading {
+	text-align: center;
+	padding: 46px;
+	color: var(--gg-muted);
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+}
+
+.geogate-loading .spinner {
+	float: none;
+	margin: 0 auto 10px;
+}
+
+.geogate-summary-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 16px;
+	margin-bottom: 18px;
+}
+
+.geogate-card {
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-top: 2px solid var(--gg-line-strong);
+	border-radius: var(--gg-radius);
+	padding: 22px 24px;
+	box-shadow: var(--gg-shadow);
+}
+
+.geogate-card .geogate-card-content {
+	flex: 1;
+}
+
+.geogate-card-value {
+	font-size: 30px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: var(--gg-ink);
+	line-height: 1.15;
+}
+
+.geogate-card-label {
+	color: var(--gg-muted);
+	font-size: 11px;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	margin-top: 6px;
+}
+
+.geogate-card-primary { border-top-color: var(--gg-accent); }
+.geogate-card-secondary { border-top-color: var(--gg-red); }
+.geogate-card-tertiary { border-top-color: var(--gg-slate); }
+.geogate-card-quaternary { border-top-color: var(--gg-ink-2); }
+
+.geogate-charts-row {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 16px;
+	margin-bottom: 16px;
+}
+
+.geogate-chart-container {
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	padding: 22px 24px;
+	box-shadow: var(--gg-shadow);
+}
+
+.geogate-chart-large {
+	grid-column: 1 / -1;
+}
+
+.geogate-chart-container h3 {
+	margin: 0 0 14px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--gg-line);
+	font-size: 14.5px;
+	font-weight: 650;
+	color: var(--gg-ink);
+}
+
+.geogate-chart-container canvas {
+	max-height: 300px;
+}
+
+.geogate-chart-table-container {
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	padding: 22px 24px;
+	box-shadow: var(--gg-shadow);
+}
+
+.geogate-chart-table-container h3 {
+	margin: 0 0 6px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--gg-line);
+	font-size: 14.5px;
+	font-weight: 650;
+	color: var(--gg-ink);
+}
+
+.geogate-chart-table-container table {
+	margin-top: 10px;
+	border: none;
+}
+
+.geogate-chart-table-container code {
+	background: #f4f2ec;
+	padding: 2px 6px;
+	border-radius: 4px;
+}
+
+/* ---------- Live Monitor ---------- */
+
+.geogate-live-indicator {
+	display: inline-flex;
+	align-items: center;
+	margin-left: 14px;
+	padding: 6px 13px;
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.09em;
+	color: var(--gg-red);
+	vertical-align: middle;
+}
+
+.geogate-live-dot {
+	width: 8px;
+	height: 8px;
+	background: var(--gg-red);
+	border-radius: 50%;
+	margin-right: 7px;
+	animation: geogate-pulse 1.6s infinite;
+}
+
+@keyframes geogate-pulse {
+	0%, 100% { opacity: 1; transform: scale(1); }
+	50% { opacity: 0.55; transform: scale(1.15); }
+}
+
+.geogate-monitor-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 16px;
+	margin: 20px 0;
+}
+
+.geogate-stat-card {
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-top: 2px solid var(--gg-line-strong);
+	border-radius: var(--gg-radius);
+	padding: 20px 22px;
+	box-shadow: var(--gg-shadow);
+}
+
+.geogate-stat-content {
+	flex: 1;
+}
+
+.geogate-stat-value {
+	font-size: 28px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: var(--gg-ink);
+	line-height: 1.1;
+}
+
+.geogate-stat-label {
+	color: var(--gg-muted);
+	font-size: 11px;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	margin-top: 6px;
+}
+
+.geogate-stat-active { border-top-color: var(--gg-green); }
+.geogate-stat-visitors { border-top-color: var(--gg-slate); }
+.geogate-stat-blocks { border-top-color: var(--gg-red); }
+.geogate-stat-requests { border-top-color: var(--gg-accent); }
+
+.geogate-monitor-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+	margin-bottom: 16px;
+}
+
+.geogate-monitor-panel {
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	overflow: hidden;
+	box-shadow: var(--gg-shadow);
+	margin-bottom: 16px;
+}
+
+.geogate-panel-full {
+	grid-column: 1 / -1;
+}
+
+.geogate-panel-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 16px 22px;
+	background: var(--gg-paper);
+	border-bottom: 1px solid var(--gg-line);
+}
+
+.geogate-panel-header h2 {
+	margin: 0;
+	font-size: 14.5px;
+	font-weight: 650;
+	color: var(--gg-ink);
+}
+
+.geogate-panel-count {
+	background: var(--gg-ink);
+	color: #fff;
+	padding: 3px 11px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.geogate-panel-count-warning {
+	background: var(--gg-red);
+}
+
+.geogate-panel-content {
+	padding: 0;
+	max-height: 400px;
+	overflow-y: auto;
+}
+
+.geogate-panel-content table {
+	margin: 0;
+	border: none;
+}
+
+.geogate-panel-content thead th {
+	position: sticky;
+	top: 0;
+	background: var(--gg-paper);
+	z-index: 1;
+	font-size: 11px;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.07em;
+	color: var(--gg-muted);
+	border-bottom: 1px solid var(--gg-line-strong);
+}
+
+.geogate-panel-content tbody td {
+	color: var(--gg-ink-2);
+}
+
+.geogate-page-path {
+	color: var(--gg-muted);
+	font-size: 0.9em;
+}
+
+.geogate-new-row {
+	background: #eef6f1 !important;
+	animation: geogate-flash 0.5s ease;
+}
+
+@keyframes geogate-flash {
+	0% { background: #d8ecdf; }
+	100% { background: #eef6f1; }
+}
+
+.geogate-block-row {
+	background: #faf0ef !important;
+}
+
+.geogate-empty-state,
+.geogate-loading-row {
+	text-align: center;
+	color: var(--gg-muted);
+	padding: 30px !important;
+}
+
+/* Countries list (Live Monitor) */
+
+.geogate-countries-list {
+	padding: 20px 22px;
+}
+
+.geogate-countries-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 12px;
+}
+
+.geogate-country-item {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 13px 15px;
+	background: var(--gg-soft);
+	border: 1px solid var(--gg-line);
+	border-radius: 10px;
+}
+
+.geogate-country-flag {
+	flex: none;
+}
+
+.geogate-code-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 40px;
+	padding: 4px 8px;
+	border-radius: 6px;
+	background: var(--gg-ink);
+	color: #fff;
+	font-size: 11.5px;
+	font-weight: 650;
+	letter-spacing: 0.06em;
+}
+
+.geogate-country-info {
+	flex: 1;
+	min-width: 0;
+}
+
+.geogate-country-name {
+	font-weight: 600;
+	color: var(--gg-ink);
+	margin-bottom: 6px;
+}
+
+.geogate-country-bar {
+	height: 5px;
+	background: #eceade;
+	border-radius: 3px;
+	overflow: hidden;
+}
+
+.geogate-country-bar-fill {
+	height: 100%;
+	background: var(--gg-accent);
+	border-radius: 3px;
+	transition: width 0.5s ease;
+}
+
+.geogate-country-count {
+	font-size: 0.85em;
+	color: var(--gg-muted);
+	margin-top: 5px;
+}
+
+/* Activity feed (Live Monitor) */
+
+.geogate-activity-feed {
+	padding: 14px 20px;
+	max-height: 250px;
+	overflow-y: auto;
+	background: var(--gg-soft);
+	color: var(--gg-ink-2);
+	font-family: ui-monospace, Monaco, Consolas, monospace;
+	font-size: 12.5px;
+	line-height: 1.65;
+}
+
+.geogate-feed-item {
+	padding: 7px 0;
+	border-bottom: 1px solid var(--gg-line);
+	animation: geogate-slideIn 0.3s ease;
+	display: flex;
+	align-items: baseline;
+	gap: 2px;
+	flex-wrap: wrap;
+}
+
+@keyframes geogate-slideIn {
+	from { opacity: 0; transform: translateY(-3px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+.geogate-feed-item:last-child {
+	border-bottom: none;
+}
+
+.geogate-feed-dot {
+	flex: none;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: var(--gg-faint);
+	margin: 0 8px 0 2px;
+	align-self: center;
+}
+
+.geogate-feed-visitor .geogate-feed-dot {
+	background: var(--gg-green);
+}
+
+.geogate-feed-block .geogate-feed-dot {
+	background: var(--gg-red);
+}
+
+.geogate-feed-time {
+	color: var(--gg-faint);
+}
+
+.geogate-feed-icon {
+	margin: 0 6px;
+}
+
+.geogate-feed-ip {
+	color: var(--gg-faint);
+}
+
+.geogate-feed-visitor .geogate-feed-reason {
+	color: var(--gg-green);
+}
+
+.geogate-feed-block .geogate-feed-reason {
+	color: var(--gg-red);
+}
+
+.geogate-feed-placeholder {
+	text-align: center;
+	color: var(--gg-faint);
+	font-style: italic;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1200px) {
+	.geogate-monitor-grid,
+	.geogate-charts-row {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 900px) {
+	.geogate-settings-card {
+		grid-template-columns: 1fr;
+	}
+
+	.geogate-card-header {
+		padding: 22px 24px 0;
+	}
+
+	.geogate-settings-card .geogate-card-content {
+		padding: 14px 24px 24px;
+	}
+}
+
+@media (max-width: 600px) {
+	.geogate-hero {
+		padding: 18px 18px 0;
+	}
+
+	.geogate-field-row {
+		grid-template-columns: 1fr;
+	}
+
+	.geogate-button-group,
+	.geogate-custom-download {
+		flex-direction: column;
+	}
+
+	.geogate-settings-wrap > h1,
+	.geogate-logs-wrap > h1,
+	.geogate-analytics-wrap > h1,
+	.geogate-live-monitor-wrap > h1 {
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+
+	.geogate-live-indicator {
+		margin-left: 0;
+	}
+
+	.geogate-date-range-selector {
+		display: flex;
+		border-radius: 14px;
+	}
+}
+
+/* ---------- 3.2.0: page intros, guidance strip, break fixes ---------- */
+
+.geogate-page-intro {
+	color: var(--gg-muted);
+	font-size: 13.5px;
+	line-height: 1.55;
+	margin: 0 0 16px;
+	max-width: 720px;
+}
+
+.geogate-howto {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px 12px;
+	background: var(--gg-soft);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	padding: 14px 18px;
+	margin: 0 0 4px;
+	max-width: 1120px;
+	font-size: 13.5px;
+	color: var(--gg-ink-2);
+}
+
+.geogate-howto-step strong {
+	color: var(--gg-accent-dark);
+	margin-right: 2px;
+}
+
+.geogate-howto-arrow {
+	color: var(--gg-faint);
+}
+
+/* Block Logs toolbar + empty state */
+
+.geogate-logs-toolbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 4px 0 14px;
+}
+
+.geogate-logs-toolbar > p {
+	margin: 0;
+}
+
+.geogate-logs-count {
+	font-size: 13.5px;
+	font-weight: 600;
+	color: var(--gg-ink-2);
+}
+
+.geogate-empty-panel {
+	background: var(--gg-paper);
+	border: 1px dashed var(--gg-line-strong);
+	border-radius: var(--gg-radius);
+	padding: 40px 28px;
+	text-align: center;
+	color: var(--gg-muted);
+}
+
+.geogate-empty-panel p {
+	margin: 0;
+	font-size: 13.5px;
+	line-height: 1.6;
+}
+
+.geogate-empty-panel .geogate-empty-title {
+	font-size: 15.5px;
+	font-weight: 650;
+	color: var(--gg-ink);
+	margin-bottom: 6px;
+}
+
+.geogate-logs-wrap table.widefat code {
+	font-size: 12.5px;
+	color: var(--gg-ink-2);
+	background: none;
+	padding: 0;
+}
+
+/* Monitor panels inside the grid must not carry the standalone margin */
+
+.geogate-monitor-grid .geogate-monitor-panel {
+	margin-bottom: 0;
+}
+
+/* Tables never push panels wider than the screen */
+
+.geogate-panel-content td,
+.geogate-panel-content th,
+.geogate-chart-table-container td {
+	overflow-wrap: anywhere;
+}
+
+.geogate-logs-wrap {
+	overflow-x: auto;
+}
+
+/* Activity feed: normal text flow, dot sits inline */
+
+.geogate-feed-item {
+	display: block;
+}
+
+.geogate-feed-dot {
+	display: inline-block;
+	vertical-align: baseline;
+	margin: 0 7px 0 1px;
+}
+
+/* ---------- 3.3.0: mode choices ---------- */
+
+.geogate-field-label {
+	display: block;
+	font-weight: 650;
+	margin-bottom: 10px;
+	color: var(--gg-ink);
+}
+
+.geogate-mode-switch {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px;
+}
+
+.geogate-mode-option {
+	display: flex;
+	gap: 10px;
+	align-items: flex-start;
+	margin: 0;
+	padding: 14px 16px;
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	cursor: pointer;
+	transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.geogate-mode-option:hover {
+	border-color: var(--gg-line-strong);
+}
+
+.geogate-mode-option:has(input:checked) {
+	border-color: var(--gg-ink);
+	background: #faf8f2;
+	box-shadow: inset 0 0 0 1px var(--gg-ink);
+}
+
+.geogate-mode-option input[type="radio"] {
+	margin-top: 3px;
+	accent-color: var(--gg-ink);
+}
+
+.geogate-mode-body {
+	display: block;
+}
+
+.geogate-mode-title {
+	display: block;
+	font-weight: 650;
+	color: var(--gg-ink);
+	font-size: 13.5px;
+}
+
+.geogate-mode-desc {
+	display: block;
+	margin-top: 3px;
+	color: var(--gg-muted);
+	font-size: 12.5px;
+	line-height: 1.5;
+	font-weight: 400;
+}
+
+@media (max-width: 700px) {
+	.geogate-mode-switch {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ---------- 3.3.0: Analytics redesign ---------- */
+
+.geogate-analytics-toolbar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin: 16px 0 22px;
+}
+
+.geogate-analytics-toolbar .geogate-date-range-selector {
+	margin: 0;
+}
+
+.geogate-range-label {
+	font-size: 11px;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--gg-muted);
+}
+
+.geogate-an-overview {
+	display: grid;
+	grid-template-columns: minmax(220px, 1fr) 2fr;
+	gap: 0;
+	margin-bottom: 16px;
+	background: var(--gg-ink);
+	border-radius: var(--gg-radius);
+	overflow: hidden;
+	box-shadow: var(--gg-shadow);
+}
+
+.geogate-an-overview-main {
+	padding: 26px 28px;
+	color: #fff;
+}
+
+.geogate-an-overview-value {
+	font-size: 44px;
+	font-weight: 700;
+	letter-spacing: -0.03em;
+	line-height: 1.05;
+}
+
+.geogate-an-overview-label {
+	margin-top: 8px;
+	font-size: 11px;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.09em;
+	color: #d8d2c2;
+}
+
+.geogate-an-overview-sub {
+	margin-top: 4px;
+	font-size: 12.5px;
+	color: #a8a294;
+}
+
+.geogate-an-overview-side {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	background: var(--gg-paper);
+}
+
+.geogate-an-mini {
+	padding: 20px 24px;
+	border-left: 1px solid var(--gg-line);
+	border-top: 1px solid var(--gg-line);
+}
+
+.geogate-an-mini:nth-child(-n+2) {
+	border-top: none;
+}
+
+.geogate-an-mini-value {
+	font-size: 24px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: var(--gg-ink);
+	line-height: 1.15;
+}
+
+.geogate-an-mini-label {
+	margin-top: 5px;
+	font-size: 11px;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--gg-muted);
+}
+
+.geogate-an-panel {
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	padding: 22px 24px;
+	box-shadow: var(--gg-shadow);
+	margin-bottom: 16px;
+}
+
+.geogate-an-panel-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 12px;
+	margin: 0 0 14px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--gg-line);
+}
+
+.geogate-an-panel-head h3 {
+	margin: 0;
+	font-size: 14.5px;
+	font-weight: 650;
+	color: var(--gg-ink);
+}
+
+.geogate-an-panel-note {
+	font-size: 12px;
+	color: var(--gg-muted);
+	white-space: nowrap;
+}
+
+.geogate-an-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+.geogate-an-grid .geogate-an-panel {
+	margin-bottom: 16px;
+}
+
+.geogate-an-canvas {
+	position: relative;
+	height: 220px;
+}
+
+.geogate-an-canvas-large {
+	height: 300px;
+}
+
+.geogate-an-rank {
+	margin-top: 16px;
+	border-top: 1px solid var(--gg-line);
+}
+
+.geogate-an-rank-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 0;
+	border-bottom: 1px solid var(--gg-line);
+	font-size: 13px;
+}
+
+.geogate-an-rank-row:last-child {
+	border-bottom: none;
+}
+
+.geogate-an-rank-name {
+	color: var(--gg-ink);
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.geogate-an-rank-bar {
+	flex: 1;
+	height: 5px;
+	background: #f0eee7;
+	border-radius: 999px;
+	overflow: hidden;
+	min-width: 40px;
+}
+
+.geogate-an-rank-bar > span {
+	display: block;
+	height: 100%;
+	background: var(--gg-accent);
+	border-radius: 999px;
+}
+
+.geogate-an-rank-count {
+	color: var(--gg-muted);
+	font-size: 12.5px;
+	white-space: nowrap;
+}
+
+.geogate-an-nodata {
+	margin: 6px 0 2px;
+	color: var(--gg-muted);
+	font-size: 13px;
+}
+
+.geogate-an-empty {
+	margin-bottom: 16px;
+	padding: 26px 28px;
+	background: var(--gg-paper);
+	border: 1px dashed var(--gg-line-strong);
+	border-radius: var(--gg-radius);
+	text-align: center;
+}
+
+.geogate-an-empty h3 {
+	margin: 0 0 6px;
+	font-size: 15px;
+	font-weight: 650;
+	color: var(--gg-ink);
+}
+
+.geogate-an-empty p {
+	margin: 0 auto;
+	max-width: 560px;
+	color: var(--gg-muted);
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+.geogate-an-error {
+	padding: 34px 28px;
+	background: var(--gg-paper);
+	border: 1px solid var(--gg-line);
+	border-radius: var(--gg-radius);
+	text-align: center;
+}
+
+.geogate-an-error h3 {
+	margin: 0 0 6px;
+	font-size: 15px;
+	font-weight: 650;
+	color: var(--gg-red);
+}
+
+.geogate-an-error p {
+	margin: 0 0 16px;
+	color: var(--gg-muted);
+	font-size: 13px;
+}
+
+.geogate-an-table-wrap {
+	overflow-x: auto;
+}
+
+.geogate-an-table-wrap table {
+	border: none;
+	margin: 0;
+}
+
+.geogate-an-table-wrap td {
+	overflow-wrap: anywhere;
+}
+
+.geogate-an-table-wrap code {
+	background: #f4f2ec;
+	padding: 2px 6px;
+	border-radius: 4px;
+}
+
+.geogate-stat-sub {
+	margin-top: 4px;
+	font-size: 12px;
+	color: var(--gg-muted);
+}
+
+@media (max-width: 960px) {
+	.geogate-an-overview {
+		grid-template-columns: 1fr;
+	}
+
+	.geogate-an-mini {
+		border-left: none;
+	}
+
+	.geogate-an-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ---------- 3.3.1: real-data notes ---------- */
+
+.geogate-table-note {
+	text-align: center;
+	color: var(--gg-muted);
+	font-size: 12.5px;
+	padding: 12px !important;
+}
+
+/* Blocked badge on the monitor's active-visitors table (3.3.2). */
+.geogate-blocked-badge { display: inline-block; padding: 1px 7px; border-radius: 999px; background: #fbeae8; color: #a12622; font-size: 11px; font-weight: 600; vertical-align: 1px; }
